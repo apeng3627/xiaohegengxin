@@ -35,7 +35,14 @@
       "tls": {
         "enabled": true,
         "server_name": "pages-q2dd.sagereef.org",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -52,9 +59,6 @@
         "enabled": true,
         "server_name": "cloud-3ijg.sagereef.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
