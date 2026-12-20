@@ -20,16 +20,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
+      "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
       "server": "95.177.87.46",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -41,9 +33,17 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    },
+    {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 05 - xiaohe",
-      "server": "31.77.117.17",
+      "server": "82.110.60.89",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -69,7 +69,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 07 - xiaohe",
-      "server": "82.110.60.89",
+      "server": "31.77.117.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
